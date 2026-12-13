@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { school, leaders, values, admissionSteps } from './school.js'
 
 const links = ['About', 'Leadership', 'Affiliation', 'Admissions', 'Contact']
-const address = `${school.locality}, ${school.city}, ${school.state}`
+const address = `${school.locality}, ${school.city}, ${school.state} - ${school.pin}`
 
 const initials = (name) => name.split(' ').map((w) => w[0]).join('')
 
@@ -111,7 +111,7 @@ export default function App() {
           <address>
             <strong>{school.name}</strong><br />
             {school.locality}<br />
-            {school.city}, {school.state}
+            {school.city}, {school.state} - {school.pin}
             <br />Mobile:{' '}
             {school.phones.map((p, i) => (
               <span key={p}>{i > 0 && ', '}<a href={`tel:+91${p}`}>{p}</a></span>

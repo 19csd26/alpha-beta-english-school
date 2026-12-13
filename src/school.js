@@ -4,6 +4,7 @@ export const school = {
   locality: 'Koiribera, Namkum',
   city: 'Ranchi',
   state: 'Jharkhand',
+  pin: '834010',
   affiliation: 'BOSSE, Sikkim',
   affiliationFull: 'Board of Open Schooling and Skill Education, Sikkim',
   phones: ['9153333488', '6377061694'],

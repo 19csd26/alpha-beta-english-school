@@ -1,6 +1,6 @@
 # Alpha Beta English School
 
-Static website for Alpha Beta English School, Koiribera, Namkum, Ranchi, Jharkhand.
+Static website for Alpha Beta English School, Koiribera, Namkum, Ranchi, Jharkhand - 834010.
 Affiliated by BOSSE, Sikkim.
 
 ## Run locally
