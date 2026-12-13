@@ -6,8 +6,9 @@ export const school = {
   state: 'Jharkhand',
   affiliation: 'BOSSE, Sikkim',
   affiliationFull: 'Board of Open Schooling and Skill Education, Sikkim',
-  phone: '', // add a number to show it on the site
-  email: '', // add an address to show it on the site
+  phones: ['9153333488', '6377061694'],
+  email: 'abeskoiribera@gmail.com',
+  mapUrl: 'https://maps.app.goo.gl/vAGvF5ozSm8ZRRd38',
 }
 
 export const leaders = [

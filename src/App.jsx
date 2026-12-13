@@ -3,7 +3,6 @@ import { school, leaders, values, admissionSteps } from './school.js'
 
 const links = ['About', 'Leadership', 'Affiliation', 'Admissions', 'Contact']
 const address = `${school.locality}, ${school.city}, ${school.state}`
-const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${school.name}, ${address}`)}`
 
 const initials = (name) => name.split(' ').map((w) => w[0]).join('')
 
@@ -113,10 +112,13 @@ export default function App() {
             <strong>{school.name}</strong><br />
             {school.locality}<br />
             {school.city}, {school.state}
-            {school.phone && <><br />Phone: <a href={`tel:${school.phone}`}>{school.phone}</a></>}
+            <br />Mobile:{' '}
+            {school.phones.map((p, i) => (
+              <span key={p}>{i > 0 && ', '}<a href={`tel:+91${p}`}>{p}</a></span>
+            ))}
             {school.email && <><br />Email: <a href={`mailto:${school.email}`}>{school.email}</a></>}
           </address>
-          <a className="btn primary" href={mapUrl} target="_blank" rel="noreferrer">Open in Google Maps</a>
+          <a className="btn primary" href={school.mapUrl} target="_blank" rel="noreferrer">Open in Google Maps</a>
         </Section>
       </main>
       <footer>
